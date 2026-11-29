@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">CarValuationKe</string>
+    <string name="wiki_api_url" translatable="false">https://en.wikipedia.org/w/api.php?action=query&amp;titles=%1$s&amp;prop=pageimages|extracts&amp;exintro=1&amp;explaintext=1&amp;pithumbsize=700&amp;redirects=1&amp;format=json</string>
 </resources>
