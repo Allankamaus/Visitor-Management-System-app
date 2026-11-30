@@ -1,0 +1,6 @@
+{
+  "name": "Executive VMS",
+  "description": "Residential & corporate visitor management, digital gate passes, guard terminal verification, and automated privacy compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
